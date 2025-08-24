@@ -1,8 +1,8 @@
 from argparse import ArgumentParser
 import os
-from enum import StrEnum, auto
+from enum import Enum, auto
 
-class OutFormat(StrEnum):
+class OutFormat(str, Enum):
     UNICODE = auto()
     ASCII = auto()
     NUMERIC = auto()
